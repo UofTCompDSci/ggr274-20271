@@ -7,10 +7,10 @@
 
 - Alex Ramiller
     * Email: ggr274-20271@cs.utoronto.ca
-    * Office hours: Monday 3-4pm, [Sidney Smith 5028](https://map.utoronto.ca/?id=1809#!m/494510)
+    * Office hours: TBA, [Sidney Smith 5028](https://map.utoronto.ca/?id=1809#!m/494510)
 - Karen Reid
     * Email: ggr174-20271@cs.utoronto.ca
-    * Office hours: Tuesday 4:30-5:30, [Bahen Centre for IT BA4224](https://map.utoronto.ca/?id=1809#!m/494470) 
+    * Office hours: TBA, [Bahen Centre for IT BA4224](https://map.utoronto.ca/?id=1809#!m/494470) 
 
 
 Teaching assistants:
