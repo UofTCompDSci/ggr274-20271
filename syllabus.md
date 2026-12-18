@@ -31,17 +31,17 @@ Teaching assistants:
 
 Day    |Time             |Location
 -------|-----------------|---------
-Tuesday|09:10am - 11:00am|[BL 205](https://map.utoronto.ca/?id=1809#!m/982234?s/BL)
+Tuesday|09:10am - 11:00am|[RW 110](https://map.utoronto.ca/?id=1809#!m/494515?s/rw)
 
 **Tutorials**: 
 
 Section  | Day       | Time             | Location
 ---------|-----------|------------------|------------------------------------------------------
-PRA0101  |Tuesday    |12:10pm - 1:00pm  |[BL 112](https://map.utoronto.ca/?id=1809#!m/982234?s/BL)
-PRA0201  |Tuesday    |1:10pm - 2:00pm   |[BL 113](https://map.utoronto.ca/?id=1809#!m/982234?s/BL)
-PRA0301  |Wednesday  |11:10am - 12:00pm |[UC 67](https://map.utoronto.ca/?id=1809#!ct/45469?m/1055922)
-PRA0401  |Wednesday  |12:10pm - 1:00pm  |[UC 67](https://map.utoronto.ca/?id=1809#!ct/45469?m/1055922)
-PRA0501  |Wednesday  |1:10pm - 2:00pm   |[UC 65](https://map.utoronto.ca/?id=1809#!ct/45469?m/1055922)
+PRA0101  |Tuesday    |12:10pm - 1:00pm  |[MP 118](https://map.utoronto.ca/?id=1809#!ce/48593?ct/45469,0,48654,48655,48656,48657,48658?m/1012756?s/MP)
+PRA0201  |Tuesday    |1:10pm - 2:00pm   |[AP 124](https://map.utoronto.ca/?id=1809#!ce/48593?ct/45469,0,48654,48655,48656,48657,48658?m/494472?s/AP)
+PRA0301  |Wednesday  |11:10am - 12:00pm |[WE 74](https://map.utoronto.ca/?id=1809#!ct/45469?m/983212?s/WE)
+PRA0401  |Wednesday  |12:10pm - 1:00pm  |[WI 2006](https://map.utoronto.ca/?id=1809#!ce/48593?ct/45469,0,48654,48655,48656,48657,48658?m/1012769?s/WI)
+PRA0501  |Wednesday  |1:10pm - 2:00pm   |[WE 74](https://map.utoronto.ca/?id=1809#!ct/45469?m/983212?s/WE)
 PRA0601  |Thursday   |11:10am - 12:00pm |[SS 2101](https://map.utoronto.ca/?id=1809#!ct/45469?m/494510?s/sidney)
 
 
